@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "cors": "^2.8.5",
+    "mongoose": "^8.18.0"
+  }
+}
